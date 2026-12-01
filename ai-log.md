@@ -41,10 +41,10 @@ EXAMPLE:
 Minimum of 5 meaningful AI logs.
 -->
 
-## Entry 1: [Date]
-- **User story:**
-- **What I asked:**
-- **What the AI suggested:**
-- **What I changed or rejected, and why:**
-- **How I tested it:**
-- **What I learned:**
+## Entry 1: [12/1/2026]
+- **User story: Responsive Nvigation Br
+- **What I asked:** I want to make a responsive navigation bar that turns into a hamburger when i squeeze the screen
+- **What the AI suggested:** Claude added a hamburger button to my HTML and hide the nav links in a media query and a js click event to toggle open the hamburger
+- **What I changed or rejected, and why:** I changed the colors to match the websites color and added a <script></script> to my header because it did not work when i first tested it because i forgot about it
+- **How I tested it:** I squeezed the window browser and see if the nav bar would turn into a hamburger and use the browser DevTool device mode to see if it works and it did and then clicked it to see if the nav link are there, so overall it passed my acceptance criteria of responsive navigation
+- **What I learned:** responsive navigation bar using css and javascript and do not forget to connect my html to the js

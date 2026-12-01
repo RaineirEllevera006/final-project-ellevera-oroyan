@@ -1,40 +1,23 @@
 # User Stories
-<!--
-A user story describes ONE thing a user wants to do, from their point of view.
-Write 3–5 stories using this format:
 
-As a [type of user], I want to [do something] so that [I get this benefit].
+### Feature: F1 Updates Dashboard
+US1: As a user, I want to view the latest F1 updates in one place so that I can stay informed without visiting multiple websites.
 
-Tips:
-- Give each story an ID (US1, US2...). You'll use these IDs in acceptance-criteria.md.
-- One action per story. If you see "and" in the middle, split it into two stories.
-- The "so that" part is the reason. If you can't think of one, you may not need that feature.
-- Put your most important story first. That's the one you'll build first.
+US2: As a user, I want to navigate between different sections of the website so that I can quickly find the information I need.
 
-Example:
-US1: As a customer, I want to see today's menu with prices so that I can decide what to order.
+US3:  As a user, I want to view important race information on the homepage so that I can quickly check current F1 updates.
 
-US - User Story
--->
+### Feature: Standings and Race Schedule
+US1: As a user, I want to view the driver standings so that I can know the current championship positions.
 
-### Feature: 
-US1:
+US2: As a user, I want to view the constructor standings so that I can compare the performance of F1 teams.
 
-US2:
+US3: As a user, I want to view the race schedule so that I can know when and where the next Grand Prix will take place.
 
-US3:
+### Feature: F1 News and Results
+US1: As a user, I want to view the latest F1 news so that I can stay updated on recent developments.
 
-### Feature: 
-US1:
+US2: As a user, I want to view race results so that I can see how the drivers performed in completed races.
 
-US2:
-
-US3:
-
-### Feature:
-US1:
-
-US2:
-
-US3:
+US3: As a user, I want to filter information by category so that I can quickly find news, schedules, results, or standings.
 
