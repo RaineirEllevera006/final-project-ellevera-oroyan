@@ -60,6 +60,25 @@ header {
     object-fit: cover; 
 }
 
+.driver {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    vertical-align: middle;
+    margin-right: 12px;
+}
+
+.team{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    vertical-align: middle;
+    margin-right: 12px;
+}
+
+
 .logo span {
     color: #e10600;
 }
@@ -110,7 +129,6 @@ header {
 
 .hero {
     min-height: 600px;
-    background: linear-gradient(90deg, #080808 0%, #101010 60%, #1a1a1a 100%);
     background-image: url( images/formulalogo.png);
     background-repeat: no-repeat;
     background-position: center;
@@ -120,17 +138,6 @@ header {
     overflow: hidden;
     display: flex;
     align-items: center;
-}
-
-.hero::after {
-    content: "";
-    position: absolute;
-    width: 600px;
-    height: 600px;
-    border: 100px solid rgba(225, 6, 0, 0.08);
-    border-radius: 50%;
-    right: -200px;
-    top: -150px;
 }
 
 .hero-content {
@@ -207,16 +214,6 @@ header {
 .btn.secondary:hover {
     background: white;
     color: #111;
-}
-
-.hero-number {
-    position: absolute;
-    right: 10%;
-    bottom: -40px;
-    font-size: 250px;
-    font-weight: 900;
-    font-style: italic;
-    color: rgba(255,255,255,0.04);
 }
 
 
@@ -396,19 +393,12 @@ header {
 .news-image {
     height: 190px;
     position: relative;
-    background: linear-gradient(135deg, #111, #444);
+    background-image:url(images/news1.png);
+    background-position: center;
+    background-size: cover;
 }
 
-.news-image::before {
-    content: "F1";
-    position: absolute;
-    right: 20px;
-    bottom: -15px;
-    color: rgba(255,255,255,0.08);
-    font-size: 100px;
-    font-weight: 900;
-    font-style: italic;
-}
+
 
 .news-image span {
     position: absolute;
@@ -422,15 +412,21 @@ header {
 }
 
 .news-image-2 {
-    background: linear-gradient(135deg, #171717, #5b2020);
+    background-image: url(images/news2.png);
+    background-position: center;
+    background-size: cover;
 }
 
 .news-image-3 {
-    background: linear-gradient(135deg, #111, #252525);
+    background-image: url(images/news3.png);
+    background-position: center;
+    background-size: cover;
 }
 
 .news-image-4 {
-    background: linear-gradient(135deg, #242424, #111);
+    background-image: url(images/news4.png);
+    background-position: center;
+    background-size: cover;
 }
 
 .news-content {
@@ -439,7 +435,7 @@ header {
 
 .news-content small {
     color: #999;
-    font-size: 10px;
+    font-size: 15px;
     font-weight: bold;
 }
 
@@ -450,19 +446,19 @@ header {
 }
 
 .news-content h3 {
-    font-size: 19px;
+    font-size: 25px;
 }
 
 .news-content p {
     color: #777;
-    font-size: 13px;
+    font-size: 15px;
 }
 
 .news-content a {
     display: inline-block;
     margin-top: 18px;
     color: #e10600;
-    font-size: 10px;
+    font-size: 20px;
     font-weight: bold;
 }
 
@@ -471,30 +467,129 @@ header {
    PAGE HEADER
 ========================================= */
 
-.page-header {
-    background: #0a0a0a;
+.page-header-news{
+    min-height: 500px;
+    background-image: url(images/news.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
     color: white;
     padding: 100px 30px;
     text-align: center;
 }
 
-.page-header p {
+.page-header-news p {
     color: #e10600;
-    font-size: 12px;
+    font-size: 15px;
     letter-spacing: 3px;
     font-weight: bold;
 }
 
-.page-header h1 {
+.page-header-news h1 {
     font-size: clamp(45px, 7vw, 75px);
     line-height: 1;
     margin: 10px 0;
     font-weight: 900;
 }
 
-.page-header span {
+.page-header-news span {
+    color: #999;
+    font-size: 12px;
+}
+
+.page-header-results{
+    min-height: 500px;
+    background-image: url(images/results.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    color: rgb(255, 251, 251);
+    padding: 100px 30px;
+    text-align: center;
+}
+
+.page-header-results p {
+    color: #e10600;
+    font-size: 20px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.page-header-results h1 {
+    font-size: clamp(45px, 7vw, 75px);
+    line-height: 1;
+    font-size: 75px;
+    margin: 10px 0;
+    font-weight: 900;
+}
+
+.page-header-results span {
     color: #999;
     font-size: 15px;
+}
+
+.page-header-schedule{
+    min-height: 500px;
+    background-image: url(images/schedule.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    color: white;
+    padding: 100px 30px;
+    text-align: center;
+}
+
+.page-header-schedule p {
+    color: #e10600;
+    font-size: 15px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.page-header-schedule h1 {
+    font-size: clamp(45px, 7vw, 75px);
+    line-height: 1;
+    margin: 10px 0;
+    font-weight: 900;
+}
+
+.page-header-schedule span {
+    color: #999;
+    font-size: 12px;
+}
+
+.page-header-standings{
+    min-height: 500px;
+    background-image: url(images/standings.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    color: white;
+    padding: 100px 30px;
+    text-align: center;
+}
+
+.page-header-standings p {
+    color: #e10600;
+    font-size: 15px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.page-header-standings h1 {
+    font-size: clamp(45px, 7vw, 75px);
+    line-height: 1;
+    margin: 10px 0;
+    font-weight: 900;
+}
+
+.page-header-standings span {
+    color: #999;
+    font-size: 12px;
 }
 
 
@@ -549,7 +644,7 @@ header {
 .table-container {
     overflow-x: auto;
     margin-top: 30px;
-    background: rgba(255, 255, 255, 0.363);
+    background: rgb(255, 255, 255);
     border-radius: 10px;
 }
 
@@ -582,7 +677,7 @@ tbody tr {
 }
 
 tbody tr:hover {
-    background: #fd0000c7;
+    background: #fd0000;
 }
 
 tbody tr.leader {
@@ -595,7 +690,7 @@ tbody tr{
 
 td:first-child {
     font-weight: bold;
-    color: #999;
+    color: #000000;
 }
 
 td:last-child {
@@ -679,11 +774,13 @@ td:last-child {
     letter-spacing: 1px;
     text-align: center;
     padding: 8px;
-    background: #eee;
+    background: #089b39;
+    border-radius: 10px;
+    color: white;
 }
 
 .status.next {
-    background: #e10600;
+    background: #b10c07;
     color: white;
 }
 
@@ -693,27 +790,32 @@ td:last-child {
 ========================================= */
 
 .result-header {
-    background: #101010;
-    color: white;
+    height: 400px;
+    background-image: url(images/qatar.png);
+    background-position: center;
+    background-size: cover;
+    backdrop-filter: blur(5px); 
     padding: 35px;
     border-radius: 10px;
 }
 
+
 .result-header p {
     color: #e10600;
-    font-size: 10px;
+    font-size: 30px;
     font-weight: bold;
     letter-spacing: 2px;
 }
 
 .result-header h2 {
-    font-size: 30px;
+    font-size: 80px;
+    color: rgb(0, 0, 0);
     margin: 5px 0;
 }
 
 .result-header span {
-    color: #999;
-    font-size: 13px;
+    color: #000000;
+    font-size: 18px;
 }
 
 .podium-first {
@@ -825,12 +927,13 @@ footer {
 
 @media (max-width: 900px) {
  .navbar {
-        flex-direction: row;       /* logo left, hamburger right */
-        flex-wrap: wrap;           /* lets the menu drop to its own row */
+        flex-direction: row;       
+        flex-wrap: wrap;           
         justify-content: space-between;
         align-items: center;
         padding: 20px;
         gap: 0;
+        transition: 1s ease-in-out;
     }
 
     .menu-toggle {
@@ -838,7 +941,7 @@ footer {
     }
 
     .nav-links {
-        display: none;             /* hidden until the button is clicked */
+        display: none;      
         width: 100%;
         flex-direction: column;
         align-items: stretch;
@@ -853,13 +956,13 @@ footer {
         padding: 12px 10px;
         text-align: center;
         border-top: 1px solid rgba(255, 255, 255, 0.1);
+        
     }
 
     .nav-links a.active::after {
         display: none;
     }
 
-    /* hamburger turns into an X */
     .menu-toggle.open span:nth-child(1) {
         transform: translateY(8px) rotate(45deg);
     }
