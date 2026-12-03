@@ -527,8 +527,9 @@ header {
 .page-header-news h1 {
     line-height: 1;
     margin: 10px 0;
-    font-size: 70px;
+    font-size: clamp(32px, 9vw, 70px);
     font-weight: 900;
+    overflow-wrap: break-word;
 }
 
 .page-header-news span {
@@ -557,9 +558,10 @@ header {
 
 .page-header-results h1 {
     line-height: 1;
-    font-size: 75px;
     margin: 10px 0;
+    font-size: clamp(32px, 9vw, 70px);
     font-weight: 900;
+    overflow-wrap: break-word;
 }
 
 .page-header-results span {
@@ -589,8 +591,9 @@ header {
 .page-header-schedule h1 {
     line-height: 1;
     margin: 10px 0;
-    font-size: 75px;
+    font-size: clamp(32px, 9vw, 70px);
     font-weight: 900;
+    overflow-wrap: break-word;
 }
 
 .page-header-schedule span {
@@ -620,8 +623,9 @@ header {
 .page-header-standings h1 {
     line-height: 1;
     margin: 10px 0;
-    font-size: 75px;
+    font-size: clamp(32px, 9vw, 70px);
     font-weight: 900;
+    overflow-wrap: break-word;
 }
 
 .page-header-standings span {
