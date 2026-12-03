@@ -454,6 +454,14 @@ header {
     background-size: cover;
 }
 
+.news-image-8 {
+    height: 190px;
+    position: relative;
+    background-image: url(images/news8.png);
+    background-position: center;
+    background-size: cover;
+}
+
 .news-content {
     padding: 25px;
 }
