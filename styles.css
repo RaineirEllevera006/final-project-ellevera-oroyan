@@ -462,6 +462,14 @@ header {
     background-size: cover;
 }
 
+.news-image-9 {
+    height: 190px;
+    position: relative;
+    background-image: url(images/news9.png);
+    background-position: center;
+    background-size: cover;
+}
+
 .news-content {
     padding: 25px;
 }
