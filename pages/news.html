@@ -24,8 +24,8 @@
         </button>
 
         <div class="nav-links">
-            <a href="index.html" class="active">HOME</a>
-            <a href="news.html">NEWS</a>
+            <a href="index.html">HOME</a>
+            <a class="active" href="news.html">NEWS</a>
             <a href="standings.html">STANDINGS</a>
             <a href="schedule.html">SCHEDULE</a>
             <a href="results.html">RESULTS</a>
@@ -46,22 +46,42 @@
     <section class="section">
 
         <div class="filter-bar">
-            <a href="#all" class="filter active-filter">ALL NEWS</a>
-            <a href="#racing" class="filter">RACING</a>
-            <a href="#teams" class="filter">TEAMS</a>
-            <a href="#drivers" class="filter">DRIVERS</a>
+            <a href="#all" class="filter active-filter" data-filter="all">ALL NEWS</a>
+            <a href="#racing" class="filter" data-filter="racing">RACING</a>
+            <a href="#teams" class="filter" data-filter="teams">TEAMS</a>
+            <a href="#drivers" class="filter" data-filter="drivers">DRIVERS</a>
+            <button type="button" class="sort-btn" id="sort-btn" data-order="newest">NEWEST FIRST ↓</button>
         </div>
+        
+        
 
 
         <div class="news-large-grid">
 
-            <article class="news-card large-news">
+            <article class="news-card large-news" data-category="drivers" data-date="2026-11-01">
                 <div class="news-image news-image-1">
-                    <span>FEATURED</span>
+                    <span>DRIVERS</span>
                 </div>
 
                 <div class="news-content">
-                    <small>30 NOV 2026</small>
+                    <small>01 NOV 2026</small>
+                    <h2>Kimi Antonelli Formula 1 2026 Champion</h2>
+                    <p>
+                       Kimi Antonelli finished 3rd in the Mexico City Grand Prix
+                       and secures the 2026 title and becomes the youngest
+                       Formula 1 Champion 
+                    </p>
+                    <a href="#">READ FULL STORY →</a>
+                </div>
+            </article>
+
+            <article class="news-card large-news" data-category="teams" data-date="2026-10-28">
+                <div class="news-image news-image-2">
+                    <span>TEAMS</span>
+                </div>
+
+                <div class="news-content">
+                    <small>28 OCT 2026</small>
                     <h2>Teams prepare for the final races of the season</h2>
                     <p>
                         Formula One teams are preparing for the final
@@ -74,13 +94,13 @@
             </article>
 
 
-            <article class="news-card large-news">
-                <div class="news-image news-image-2">
+            <article class="news-card large-news" data-category="racing" data-date="2026-08-17">
+                <div class="news-image news-image-3">
                     <span>RACING</span>
                 </div>
 
                 <div class="news-content">
-                    <small>29 NOV 2026</small>
+                    <small>17 AUG 2026</small>
                     <h2>Drivers focus on maximizing championship points</h2>
                     <p>
                         With the championship battle continuing,
@@ -92,13 +112,13 @@
             </article>
 
 
-            <article class="news-card large-news">
-                <div class="news-image news-image-3">
+            <article class="news-card large-news" data-category="teams" data-date="2026-05-07">
+                <div class="news-image news-image-4">
                     <span>UPDATE</span>
                 </div>
 
                 <div class="news-content">
-                    <small>28 NOV 2026</small>
+                    <small>07 MAY 2026</small>
                     <h2>Race weekend preparations are underway</h2>
                     <p>
                         Teams have begun preparing their cars and
@@ -109,13 +129,13 @@
             </article>
 
 
-            <article class="news-card large-news">
-                <div class="news-image news-image-4">
+            <article class="news-card large-news" data-category="teams" data-date="2026-05-14">
+                <div class="news-image news-image-5">
                     <span>TEAM</span>
                 </div>
 
                 <div class="news-content">
-                    <small>27 NOV 2026</small>
+                    <small>14 MAY 2026</small>
                     <h2>Teams analyze performance ahead of the next race</h2>
                     <p>
                         Engineers are analyzing recent race data and
@@ -125,6 +145,8 @@
                     <a href="#">READ FULL STORY →</a>
                 </div>
             </article>
+
+            
 
         </div>
 

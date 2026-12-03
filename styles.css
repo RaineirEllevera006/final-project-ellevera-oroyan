@@ -21,9 +21,8 @@ a {
 }
 
 
-/* =========================================
-   NAVIGATION
-========================================= */
+/*NAVIGATION HEHE HAYSZ*/
+
 
 header {
     background: #080808;
@@ -90,42 +89,39 @@ header {
 }
 
 .nav-links a {
-    color: #bdbdbd;
+    color: #ffffff;
     padding: 30px 16px;
     font-size: 13px;
     font-weight: bold;
     letter-spacing: 1px;
-    transition: 0.3s ease-in-out;
     position: relative;
-    
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
 }
 
-.nav-links a:hover {
+.nav-links a:hover,
+.nav-links a.active {
     color: #ff0000;
-    transition: 0.5s ease-in-out;
-}
-
-.nav-links a {
-    transition: 0.5s ease-in-out;
-    color: #ffffff;
-
 }
 
 .nav-links a::after {
     content: "";
-    position: flex;
+    position: absolute;
     height: 3px;
     background: #e10600;
     left: 16px;
     right: 16px;
     bottom: 0;
-    transition: 0.5s ease-in-out;
+    transform: scaleX(0);
+    transition: transform 0.3s ease-in-out;
 }
 
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    transform: scaleX(1);
+}
 
-/* =========================================
-   HERO
-========================================= */
+/*HERO HEHI*/
 
 .hero {
     min-height: 600px;
@@ -217,9 +213,7 @@ header {
 }
 
 
-/* =========================================
-   GENERAL SECTIONS
-========================================= */
+/*GENERAL SECTIONS HEHES*/
 
 .section {
     max-width: 1250px;
@@ -243,9 +237,7 @@ header {
 }
 
 
-/* =========================================
-   FEATURE CARDS
-========================================= */
+/*FEATURE CARDS HIHES*/
 
 .feature-grid {
     display: grid;
@@ -296,9 +288,7 @@ header {
 }
 
 
-/* =========================================
-   NEXT RACE
-========================================= */
+/*NEXT RACE HIHIS*/
 
 .next-race {
     background: #970702;
@@ -353,9 +343,7 @@ header {
 }
 
 
-/* =========================================
-   NEWS
-========================================= */
+/*NEWSSS*/
 
 .section-heading-row {
     display: flex;
@@ -390,10 +378,10 @@ header {
     box-shadow: 0 15px 30px rgba(0,0,0,0.1);
 }
 
-.news-image {
+.news-image-1 {
     height: 190px;
     position: relative;
-    background-image:url(images/news1.png);
+    background-image:url(images/results.png);
     background-position: center;
     background-size: cover;
 }
@@ -412,19 +400,33 @@ header {
 }
 
 .news-image-2 {
+    height: 190px;
+    position: relative;
     background-image: url(images/news2.png);
     background-position: center;
     background-size: cover;
 }
 
 .news-image-3 {
+    height: 190px;
+    position: relative;
     background-image: url(images/news3.png);
     background-position: center;
     background-size: cover;
 }
 
 .news-image-4 {
+    height: 190px;
+    position: relative;
     background-image: url(images/news4.png);
+    background-position: center;
+    background-size: cover;
+}
+
+.news-image-5 {
+    height: 190px;
+    position: relative;
+    background-image: url(images/news1.png);
     background-position: center;
     background-size: cover;
 }
@@ -463,10 +465,7 @@ header {
 }
 
 
-/* =========================================
-   PAGE HEADER
-========================================= */
-
+/*PAGE HEADER HEHE*/
 .page-header-news{
     min-height: 500px;
     background-image: url(images/news.png);
@@ -481,7 +480,7 @@ header {
 
 .page-header-news p {
     color: #e10600;
-    font-size: 15px;
+    font-size: 20px;
     letter-spacing: 3px;
     font-weight: bold;
 }
@@ -490,12 +489,13 @@ header {
     font-size: clamp(45px, 7vw, 75px);
     line-height: 1;
     margin: 10px 0;
+    font-size: 75px;
     font-weight: 900;
 }
 
 .page-header-news span {
     color: #999;
-    font-size: 12px;
+    font-size: 15px;
 }
 
 .page-header-results{
@@ -544,7 +544,7 @@ header {
 
 .page-header-schedule p {
     color: #e10600;
-    font-size: 15px;
+    font-size: 20px;
     letter-spacing: 3px;
     font-weight: bold;
 }
@@ -553,12 +553,13 @@ header {
     font-size: clamp(45px, 7vw, 75px);
     line-height: 1;
     margin: 10px 0;
+    font-size: 75px;
     font-weight: 900;
 }
 
 .page-header-schedule span {
     color: #999;
-    font-size: 12px;
+    font-size: 15px;
 }
 
 .page-header-standings{
@@ -575,7 +576,7 @@ header {
 
 .page-header-standings p {
     color: #e10600;
-    font-size: 15px;
+    font-size: 20px;
     letter-spacing: 3px;
     font-weight: bold;
 }
@@ -584,18 +585,17 @@ header {
     font-size: clamp(45px, 7vw, 75px);
     line-height: 1;
     margin: 10px 0;
+    font-size: 75px;
     font-weight: 900;
 }
 
 .page-header-standings span {
     color: #999;
-    font-size: 12px;
+    font-size: 15px;
 }
 
 
-/* =========================================
-   FILTERS
-========================================= */
+/*FILTERS*/
 
 .filter-bar {
     display: flex;
@@ -606,21 +606,44 @@ header {
 }
 
 .filter {
-    padding: 12px 20px;
-    font-size: 11px;
+    text-decoration: none;
+    cursor: pointer;
+    padding: 10px 15px;
+    font-size: 10px;
     font-weight: bold;
     color: #777;
+}
+
+.news-card.hide {
+    display: none;
 }
 
 .filter:hover,
 .active-filter {
     color: #e10600;
+    transition: 0.5s ease-in-out;
+}
+
+.sort-btn {
+    display: inline-block;
+    padding: 0 7px;
+    margin-left: auto;  
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    background: #e10600;
+    color: white;
+    border-radius: 15px;
+}
+
+.sort-btn:hover {
+    background-color: #ffffff;
+    color: #ff0000;
 }
 
 
-/* =========================================
-   NEWS PAGE
-========================================= */
+/*NEWSS PAGE*/
 
 .news-large-grid {
     display: grid;
@@ -637,9 +660,7 @@ header {
 }
 
 
-/* =========================================
-   TABLES
-========================================= */
+/*TABLESS*/
 
 .table-container {
     overflow-x: auto;
@@ -702,9 +723,7 @@ td:last-child {
 }
 
 
-/* =========================================
-   SCHEDULE
-========================================= */
+/*SCHEDULEE*/
 
 .schedule-list {
     display: flex;
@@ -785,9 +804,7 @@ td:last-child {
 }
 
 
-/* =========================================
-   RESULTS
-========================================= */
+/*RESULTS TSFRYINME*/
 
 .result-header {
     height: 400px;
@@ -849,9 +866,7 @@ td:last-child {
 }
 
 
-/* =========================================
-   FOOTER
-========================================= */
+/*FOOTER GANG*/
 
 footer {
     background: #090909;
@@ -901,9 +916,7 @@ footer {
 }
 
 
-/* =========================================
-   RESPONSIVE DESIGN
-========================================= */
+/*RESPONSIVE KUNOHAY*/
 
 .menu-toggle {
     display: none;
@@ -925,7 +938,7 @@ footer {
 }
 
 
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
  .navbar {
         flex-direction: row;       
         flex-wrap: wrap;           

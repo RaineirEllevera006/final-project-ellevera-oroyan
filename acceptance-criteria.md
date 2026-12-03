@@ -4,13 +4,11 @@
 US1: As a user, I want to view news details in a single page, so that I can stay updated without checking multiple websites and social media platforms. 
 - AC1.1: Each news item on the main page to display a headline, publication date, and short summary to scan recent F1 updates in one place.  
 - AC1.2: News articles listed from newest to oldest, so that the most recent updates appear at the top.
-- AC1.3: See a "No news updates available" message if no articles are loaded to know the page is working even without new content.
 
 ### Feature: Categorical Filtering
-US2: As a user, I want to filter and switch between views by category, so that I can quickly browse the exact category of race content I need.
-- AC2.1: See clickable buttons labeled News, Schedule, Results, and Standings to select a specific content section.
-- AC2.2: Display only items matching the category I selected.
-- AC2.3: A "No data available for this category" message if a selected section has no records yet (such as Results before the first race).
+US2:As a user, I want to navigate between sections and filter news by category, so that I can quickly browse the exact race content I need.
+- AC2.1: See a navigation bar with clickable links labeled Home, News, Standings, Schedule, and Results to switch between content sections, collapsing into a hamburger menu on small screens.
+- AC2.2:  See clickable buttons labeled News, Racing, Teams, and Drivers to select a specific content section.
 
 ### Feature: Race Calendar
 US3:  As a user, I want to view the race schedule in one place, so that I can easily check upcoming race dates.
