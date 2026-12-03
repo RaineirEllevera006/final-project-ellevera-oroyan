@@ -525,10 +525,9 @@ header {
 }
 
 .page-header-news h1 {
-    font-size: clamp(45px, 7vw, 75px);
     line-height: 1;
     margin: 10px 0;
-    font-size: 75px;
+    font-size: 70px;
     font-weight: 900;
 }
 
@@ -557,7 +556,6 @@ header {
 }
 
 .page-header-results h1 {
-    font-size: clamp(45px, 7vw, 75px);
     line-height: 1;
     font-size: 75px;
     margin: 10px 0;
@@ -589,7 +587,6 @@ header {
 }
 
 .page-header-schedule h1 {
-    font-size: clamp(45px, 7vw, 75px);
     line-height: 1;
     margin: 10px 0;
     font-size: 75px;
@@ -621,7 +618,6 @@ header {
 }
 
 .page-header-standings h1 {
-    font-size: clamp(45px, 7vw, 75px);
     line-height: 1;
     margin: 10px 0;
     font-size: 75px;
