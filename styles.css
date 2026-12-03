@@ -21,7 +21,7 @@ a {
 }
 
 
-/*NAVIGATION HEHE HAYSZ*/
+/*NAVIGATION*/
 
 
 header {
@@ -121,7 +121,7 @@ header {
     transform: scaleX(1);
 }
 
-/*HERO HEHI*/
+/*HERO*/
 
 .hero {
     min-height: 600px;
@@ -213,7 +213,7 @@ header {
 }
 
 
-/*GENERAL SECTIONS HEHES*/
+/*GENERAL SECTIONS*/
 
 .section {
     max-width: 1250px;
@@ -237,7 +237,7 @@ header {
 }
 
 
-/*FEATURE CARDS HIHES*/
+/*FEATURE CARDS*/
 
 .feature-grid {
     display: grid;
@@ -343,7 +343,7 @@ header {
 }
 
 
-/*NEWSSS*/
+/*NEWS*/
 
 .section-heading-row {
     display: flex;
@@ -465,7 +465,7 @@ header {
 }
 
 
-/*PAGE HEADER HEHE*/
+/*PAGE HEADER*/
 .page-header-news{
     min-height: 500px;
     background-image: url(images/news.png);
@@ -660,7 +660,7 @@ header {
 }
 
 
-/*TABLESS*/
+/*TABLES*/
 
 .table-container {
     overflow-x: auto;
@@ -723,7 +723,7 @@ td:last-child {
 }
 
 
-/*SCHEDULEE*/
+/*SCHEDULE*/
 
 .schedule-list {
     display: flex;
@@ -804,7 +804,7 @@ td:last-child {
 }
 
 
-/*RESULTS TSFRYINME*/
+/*RESULTS*/
 
 .result-header {
     height: 400px;
@@ -916,7 +916,7 @@ footer {
 }
 
 
-/*RESPONSIVE KUNOHAY*/
+/*RESPONSIVE*/
 
 .menu-toggle {
     display: none;

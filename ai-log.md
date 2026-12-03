@@ -17,6 +17,8 @@
 - **What I learned:** JavaScript that selects elements has to run after those elements exist in the page, so the script goes at the end of the body, loads with `defer`, or waits for `DOMContentLoaded`. Otherwise `querySelector` returns `null` and the click handler never attaches.
 
 
+
+
 ## Entry [2]: December 2, 2026
 - **User story:** US2: Categorical Filtering (Standings section)
 - **What I asked:** I asked Claude how to  fix the driver picture to the left of each driver's name in the standings table. When I added the image, the names got displaced, so I shared my HTML (a `<td>` with an `<img class="driver">` and a `<strong>` name) and my CSS for `.driver`.
@@ -31,6 +33,8 @@
     - I checked every driver row, not just the first: [yes]
  
 - **What I learned:** Images are inline elements that align to the text baseline by default, so putting one next to text can push the text out of place. Wrapping them in a flex container with `align-items: center` aligns them reliably. I also learned not to put `display: flex` directly on a `<td>`, because it breaks the table cell layout, I also used the same logic to add a logo in the header and it worked.
+
+
 
 
 ## Entry [3]: December 3, 2026
@@ -72,6 +76,9 @@
 - **What I learned:** A more specific CSS selector (like `.nav-links a`) beats a less specific one (like `.active`), no matter which comes first, so styles can silently fail to apply. I also learned that a hard-coded `active` class has to be updated on every page, or set automatically with JavaScript by comparing the current URL to each link.
 
 
+
+
+
 ## Entry [5]: December 3, 2026
 - **User story:** US1: View news in a single page also connected to Categorical Filtering)
 - **What I asked:** I asked claude how to add a "newest to oldest" filter button to my news page's filter bar, so the news stories can be sorted by date.
@@ -89,6 +96,9 @@
   - Extra check, the sort button looks right and still works on mobile screen sizes: [pass]
 - **What I learned:** Sorting by the displayed text date ("30 NOV 2026") is unreliable, so I store a machine-readable date in a `data-date` attribute and sort on that. I also learned that re-appending existing elements with `appendChild` reorders them on the page without rebuilding them, and that the other classes on the cards, like the `hide` class from the category filter, are kept.
 
+
+
+
 ## Entry [6]: December 3, 2026
 - **User story:** US3: Race Calendar view the race schedule in one place
 - **What I asked:** I asked how to do AC3.2, which is showing the next upcoming Grand Prix at the top of the schedule with a "Next Race" badge. I then suggested using `class="status"` and `class="status next"` to tell finished races apart from the next one, and told the AI that only one unfinished race is left in my list.
@@ -104,3 +114,21 @@
   - AC3.1 (each item shows the Grand Prix name, circuit location, and race date): still displays correctly on every row after my changes: [pass]
 
 - **What I learned:** i can use a very difficult method of achieving what i want or use simple methods to get the same result.
+
+
+
+
+
+
+## Entry [7]: December 3, 2026
+- **User story:** None, extra design work. None of my criteria mention a header logo image. The change touches the navigation bar in US2 (AC2.1), so I re-checked that it still works.
+- **What I asked:** I asked how to add an image to the header, then said I wanted it on the left, with the image first and the "FORMULA UPDATES" logo text after it. After that, I asked how to make the image round.
+- **What the AI suggested:** Claude suggested putting the `<img>` inside the `.logo` link before the text, wrapping the text in a `.logo-text` div so the space between "FORMULA" and "UPDATES" isn't lost, and using `display: flex`, `align-items: center`, and `gap` on `.logo`. To make it round, it suggested a fixed, equal width and height, `border-radius: 50%`, and `object-fit: cover` so the image isn't squished. It also suggested shrinking both width and height together in the mobile media query so the circle doesn't turn into an oval.
+- **What I changed or rejected, and why:** adjusted the height and width to 40px to make it small and fit the header.
+- **How I tested it:**
+  - Extra check, the image appears on the left, before the logo text: [pass]
+  - Extra check, the image is a perfect circle, not an oval: [pass]
+  - Extra check, the image loads correctly on every page (index, news, standings, schedule, results): [pass]
+  - Extra check, the logo stays aligned with the hamburger button on mobile: [pass]
+  - AC2.1 (the navigation bar still shows all five links, and the hamburger still opens and closes the menu after adding the image): [pass]
+- **What I learned:** A circle needs a square box, so width and height must be equal before `border-radius: 50%` works, and `object-fit: cover` keeps a non-square image from stretching. I also learned that `display: flex` on a link treats the image and the text as separate items, so the text needs its own wrapper to keep the space between words.
