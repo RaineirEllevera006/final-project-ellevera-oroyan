@@ -1,6 +1,6 @@
 # [App Name]
 
-- Formula 1 Updates
+- Formula Updates
 - Every Grand Prix schedule, standing, and update, without paywalls in one web app.
 
 ## Problem
