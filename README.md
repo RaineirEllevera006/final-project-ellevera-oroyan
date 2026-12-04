@@ -22,9 +22,11 @@
 
 ## Main Feature
 
-- Feature: F1 Updates Dashboard; view news details in a single page
-- Feature: Categorical Filtering;  filter and switch between views by category
+- Feature: F1 Updates Dashboard; view latest news, details in a single page
+-Feature: Latest news; latest headlines in the current season
+- Feature: Driver and Constructor championship standings
 - Feature: Race Schedule; view the race schedule in one place
+-Feature: Race Results; view results for the latest race
 
 ## Pages
 
